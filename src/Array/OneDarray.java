@@ -1,3 +1,5 @@
+package Array;
+
 public class OneDarray{
     public static void traverse(int [] array, int index){
         if(index >= array.length){
